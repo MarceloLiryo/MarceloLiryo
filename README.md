@@ -16,14 +16,15 @@ Fora do código, tenho mais de 11 anos de Movimento Escoteiro (insígnias máxim
 
 ### 🔬 Pesquisa e Robótica
 
-- 🤖 **BahiaRT / ACSO (UNEB)** — pesquisador voluntário desde julho de 2025, trabalhando no robô de serviço **BILL**.
-- 👁️ **Visão computacional:** pipeline de reconhecimento de objetos com **YOLOv8 + OpenCV + PyTesseract (OCR)** e estimativa de pose.
-- 🔌 **Embarcados:** drivers ROS 2 e integração de sensores a laser, câmeras e microcontroladores **Arduino Nano**.
-- 🗂️ **Datasets:** métodos de avaliação e construção de datasets para treinar modelos YOLOv8 em robótica de serviço.
+- **BahiaRT / ACSO (UNEB)** — pesquisador voluntário desde julho de 2025, trabalhando no robô de serviço **BILL**.
+- **Visão computacional:** pipeline de reconhecimento de objetos com **YOLOv8 + OpenCV + PyTesseract (OCR)** e estimativa de pose.
+- **Embarcados:** drivers ROS 2 e integração de sensores a laser, câmeras e microcontroladores **Arduino Nano**.
+- **Datasets:** métodos de avaliação e construção de datasets para treinar modelos YOLOv8 em robótica de serviço.
 
 ### 📄 Produção científica
 
 - **LARA: Language-to-Action Robotic Architecture for Command Interpretation in Service Robotics** — coautor, aceito no **XVIII Simpósio Brasileiro de Robótica (SBR 2026)**.
+- **Pódio 3° lugar com o BILL da categoria @home da CBR 2026 que aconteceu em João Pessoa. De volta ao pódio pela primeira vez desde 2017 (9 anos depois)**
 - **Métodos de Criação de Datasets para Detecção de Objetos** — apresentado na **VI JAPEX/UNEB** (setembro de 2026), com Felipe Tinel e Lucas Oliveira Caldas.
 - Representei a BahiaRT e o ACSO/UNEB no **Mundo Senai 2026** e participei de eventos como **RoboCup** e **Robodori**.
 
@@ -42,7 +43,6 @@ Fora do código, tenho mais de 11 anos de Movimento Escoteiro (insígnias máxim
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -58,18 +58,20 @@ Fora do código, tenho mais de 11 anos de Movimento Escoteiro (insígnias máxim
 
 ### 🚀 Projetos
 
-- 🤖 **BILL (BahiaRT@Home)** — visão computacional, OCR e estimativa de pose, além de componentes front-end da aplicação web da equipe.
+- **BILL (BahiaRT@Home)** — visão computacional, OCR e estimativa de pose, além de componentes front-end da aplicação web da equipe.
+- **GlobalSIM** — aplicação web para consulta de cobertura internacional e gestão de clientes e eSIMs, com tabela hash, árvore B e grafos para organizar dados e calcular rotas.
+- **Restaurante Cleberlícia** — sistema de atendimento para restaurantes em Java e Swing, com gestão de mesas, cardápio, pedidos, cozinha e pagamentos, desenvolvido com princípios de orientação a objetos.
 <!-- - 🌐 **Farofa Vovó Dinah** — site institucional com mapa interativo de lojas (projeto de portfólio freelance). -->
 <!-- - 🎵 **Automação com Spotify + Last.fm** — scripts em Python (`spotipy`) para organizar playlists por artista e filtrar faixas por subgênero. -->
 <!-- - 🎮 **MinecraftServerSI** — servidor PaperMC para colegas da universidade (LuckPerms, BlueMap, DeluxeMenus, Skript). -->
-- 🕹️ **Godot 4** — protótipos de mecânicas 2D/isométricas.
+- **Godot 4** — protótipos de jogos.
 
 ### 🎓 Formação e Certificações
 
-- 🎓 **Bacharelado em Sistemas de Informação** — UNEB (2025 – 2030)
-- 🇬🇧 **Linguaskill (Cambridge English) — B2**, com C1 em Leitura e Compreensão Auditiva
-- 🐍 **Linguagem de Programação Python – Básico** — Fundação Bradesco
-- 💻 **Learn the Command Line** & outras certificações da **Codecademy** que ainda estão por vir.
+- **Bacharelado em Sistemas de Informação** — UNEB (2025 – 2030)
+- **Linguaskill (Cambridge English) — B2**, com C1 em Leitura e Compreensão Auditiva
+- **Linguagem de Programação Python – Básico** — Fundação Bradesco
+- **Learn the Command Line** & outras certificações da **Codecademy** que ainda estão por vir.
 
 ### 🎨 Outras habilidades
 
