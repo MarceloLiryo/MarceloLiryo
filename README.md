@@ -1,5 +1,7 @@
 # 👨🏻‍💻 Marcelo Líryo
 
+<div align="center">
+
 **`Pesquisador de Robótica & Visão Computacional | Desenvolvedor de Software`**
 
 Olá! Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador voluntário no ACSO/UNEB, integrando a equipe BahiaRT (Bahia Robotics Team) na liga de robótica de serviço @Home. Desenvolvo o ecossistema de software do robô BILL, com foco em visão computacional, ROS 2 e sistemas embarcados.
@@ -11,6 +13,8 @@ Fora do código, tenho mais de 11 anos de Movimento Escoteiro (insígnias máxim
 [![Lattes](https://img.shields.io/badge/Lattes-1A4B8C?style=for-the-badge&logo=googlescholar&logoColor=white)](https://busca-cv-lattes.cnpq.br/curriculo/6938892376776896)
 [![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/4lgu3m)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marceloliryo@gmail.com)
+
+</div>
 
 ---
 
@@ -30,7 +34,9 @@ Fora do código, tenho mais de 11 anos de Movimento Escoteiro (insígnias máxim
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+<h3 align="center">🤖 Linguagens e Tecnologias</h3>
+
+<div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
@@ -53,6 +59,8 @@ Fora do código, tenho mais de 11 anos de Movimento Escoteiro (insígnias máxim
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
 
 ---
 
@@ -81,7 +89,9 @@ Suporte de TI (manutenção de PCs e notebooks, instalação de sistemas) e edi�
 
 ### 📊 Estatísticas
 
-![GitLab Stats](./assets/gitlab-stats.svg)
+<p align="center">
+  <img src="./assets/gitlab-stats.svg" alt="Estatísticas do GitLab">
+</p>
 
 <!--![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MarceloLiryo&show_icons=true&theme=tokyonight&locale=pt-br)
 
