@@ -1,12 +1,10 @@
-# 👨🏻‍💻 Marcelo Líryo
-
 <div align="center">
+  
+# \<h1>Marcelo Líryo\</h1>
 
-**`Pesquisador de Robótica & Visão Computacional | Desenvolvedor de Software`**
+**`Desenvolvedor fullstack | Pesquisador de Robótica & Visão Computacional `**
 
-Olá! Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador voluntário no ACSO/UNEB, integrando a equipe BahiaRT (Bahia Robotics Team) na liga de robótica de serviço @Home. Desenvolvo o ecossistema de software do robô BILL, com foco em visão computacional, ROS 2 e sistemas embarcados.
-
-Fora do código, tenho mais de 11 anos de Movimento Escoteiro (insígnias máximas de todos os ramos até o Ramo Pioneiro), o que moldou minha forma de liderar, comunicar e trabalhar em equipe.
+Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador voluntário no ACSO/UNEB, integrando a equipe BahiaRT (Bahia Robotics Team) na liga de robótica de serviço @Home. Desenvolvo o ecossistema de software do robô BILL, com foco em visão computacional, ROS 2 e sistemas embarcados.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marceloliryo/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/marceloliryo/)
@@ -83,7 +81,8 @@ Fora do código, tenho mais de 11 anos de Movimento Escoteiro (insígnias máxim
 
 ### 🎨 Outras habilidades
 
-Suporte de TI (manutenção de PCs e notebooks, instalação de sistemas) e edição audiovisual (**Photoshop, Premiere Pro, Audacity**).
+- Suporte de TI (manutenção de PCs e notebooks, instalação de sistemas) e edição audiovisual (**Photoshop, Premiere Pro, Audacity**).
+- Tenho mais de 11 anos de Movimento Escoteiro (insígnias máximas de todos os ramos até o Ramo Pioneiro), o que moldou minha forma de liderar, comunicar e trabalhar em equipe.
 
 ---
 
