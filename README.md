@@ -11,6 +11,7 @@ Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador v
 [![Lattes](https://img.shields.io/badge/Lattes-1A4B8C?style=for-the-badge&logo=googlescholar&logoColor=white)](https://busca-cv-lattes.cnpq.br/curriculo/6938892376776896)
 [![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/4lgu3m)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marceloliryo@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/388105345752629249)
 
 </div>
 
