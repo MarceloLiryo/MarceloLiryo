@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="./banner.svg" alt="Marcelo Líryo" width="760" />
+</p>
+
 <div align="center">
   
-# \<h1>Marcelo Líryo\</h1>
+# Marcelo Líryo
 
 **`Desenvolvedor fullstack | Pesquisador de Robótica & Visão Computacional `**
 
@@ -87,7 +91,7 @@ Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador v
 
 ---
 
-### 📊 Estatísticas
+### 📊 Estatísticas do Gitlab
 
 <p align="center">
   <img src="./assets/gitlab-stats.svg" alt="Estatísticas do GitLab">
