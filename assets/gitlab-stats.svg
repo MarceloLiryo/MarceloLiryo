@@ -4,18 +4,18 @@
 
   <style>
     .bg { fill: #0d1117; }
-    .card { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .card { fill: #0d1117; stroke: #0d1117; stroke-width: 1; }
 
-    .title { fill: #e6edf3; font: 700 20px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
-    .sub { fill: #f1c40f; font: 400 13px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+    .title { fill: #ff4054; font: 700 20px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+    .sub { fill: #c9d1d9; font: 400 13px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
 
     .label { font: 600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
-    .value { fill: #f0f6fc; font: 700 24px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+    .value { fill: #c9d1d9; font: 700 24px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
 
-    .commit { fill: #58a6ff; }
-    .push { fill: #a371f7; }
-    .mr { fill: #f778ba; }
-    .project { fill: #3fb950; }
+    .commit { fill: #ff8699; }
+    .push { fill: #ff8699; }
+    .mr { fill: #ff8699; }
+    .project { fill: #ff8699; }
 
     .divider { stroke: #30363d; stroke-width: 1; }
 
