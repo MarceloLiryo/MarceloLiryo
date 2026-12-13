@@ -86,5 +86,5 @@ Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador v
 <p align="center">
   <img width="32%" src="https://github-readme-stats-one-bice.vercel.app/api?username=MarceloLiryo&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ff4054&amp;icon_color=ff8699&amp;text_color=c9d1d9" alt="Estatísticas do GitHub" />
   <img width="32%" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=MarceloLiryo&amp;layout=compact&amp;count_private=true&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ff4054&amp;text_color=c9d1d9" alt="Linguagens mais usadas no GitHub" />
-  <img width="32%" src="./assets/gitlab-stats.svg" alt="Estatísticas do GitLab" />
+  <img width="32%" src="./assets/gitlab-stats.svg?v=2" alt="Estatísticas do GitLab" />
 </p>
