@@ -62,10 +62,10 @@ Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador v
 
 ### 🛠️ Projetos
 
-- **[GlobalSIM](https://github.com/MarceloLiryo/GlobalSIM-ED2)** — Aplicação em Flask que consulta a cobertura de eSIM por país e recomenda pacotes para roteiros internacionais. Usa tabela hash para consultar países, árvore B para indexar clientes e Dijkstra para calcular rotas de menor latência simulada em um grafo interativo.
-- **[Troca em Rede](https://github.com/MarceloLiryo/Troca-em-Rede---LP3)** — Plataforma de troca de produtos com Angular e Spring Boot. Os usuários publicam anúncios, pesquisam no catálogo por filtros e enviam propostas de troca com histórico.
-- **[PopcornHUB](https://github.com/FelipeTinel/PopcornHUB)** — Sistema em C++ que recomenda títulos de streaming a partir de um questionário de gênero e subgênero implementado com árvore binária de decisão. Ordena as sugestões por avaliação dentro do subgênero priorizado e mantém o histórico dos títulos mais assistidos em uma lista duplamente encadeada.
-- **[Restaurante Cleberlícia](https://github.com/blanskijanderson-coder/LP2---Restaurante-)** — Aplicação em Java Swing que simula o atendimento de um restaurante, da escolha da mesa ao pagamento com bônus de fidelidade. A cozinha tem uma tela própria para acompanhar e marcar pedidos como entregues.
+- **[GlobalSIM](https://github.com/MarceloLiryo/GlobalSIM-ED2)** — Aplicação Flask que consulta cobertura eSIM com tabela hash, indexa clientes por ID em uma árvore B e calcula rotas de menor latência simulada com Dijkstra.
+- **[Troca em Rede](https://github.com/MarceloLiryo/Troca-em-Rede---LP3)** — Plataforma Angular com API Spring Boot para publicar anúncios, filtrar o catálogo e acompanhar propostas de troca.
+- **[PopcornHUB](https://github.com/FelipeTinel/PopcornHUB)** — Recomendador de streaming em C++ com árvore binária de decisão para sugerir títulos e DLL para o histórico.
+- **[Restaurante Cleberlícia](https://github.com/blanskijanderson-coder/LP2---Restaurante-)** — Sistema em Java Swing com telas para clientes e cozinha, controle de mesas, status dos pedidos e pagamento.
 
 ### 🎓 Formação e Certificações
 
@@ -84,9 +84,7 @@ Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador v
 ### 📊 Estatísticas
 
 <p align="center">
-  <img src="./assets/gitlab-stats.svg" alt="Estatísticas do GitLab">
-</p>
-<p align="center">
-  <img height="165" src="https://github-readme-stats-one-bice.vercel.app/api?username=MarceloLiryo&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ff4054&amp;icon_color=ff8699&amp;text_color=c9d1d9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=MarceloLiryo&amp;layout=compact&amp;count_private=true&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ff4054&amp;text_color=c9d1d9" alt="Most used languages" />
+  <img width="32%" src="https://github-readme-stats-one-bice.vercel.app/api?username=MarceloLiryo&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ff4054&amp;icon_color=ff8699&amp;text_color=c9d1d9" alt="Estatísticas do GitHub" />
+  <img width="32%" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=MarceloLiryo&amp;layout=compact&amp;count_private=true&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ff4054&amp;text_color=c9d1d9" alt="Linguagens mais usadas no GitHub" />
+  <img width="32%" src="./assets/gitlab-stats.svg" alt="Estatísticas do GitLab" />
 </p>
