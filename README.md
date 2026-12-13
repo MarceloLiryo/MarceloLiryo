@@ -4,11 +4,11 @@
 
 <div align="center">
   
-# Marcelo Líryo
+# - Marcelo Líryo -
 
 **`Desenvolvedor fullstack | Pesquisador de Robótica & Visão Computacional `**
 
-Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador voluntário no ACSO/UNEB, integrando a equipe BahiaRT (Bahia Robotics Team) na liga de robótica de serviço @Home. Desenvolvo o ecossistema de software do robô BILL, com foco em visão computacional, ROS 2 e sistemas embarcados.
+Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador voluntário no ACSO/UNEB, integrando a equipe BahiaRT (Bahia Robotics Team) na liga de robótica de serviço @Home. Desenvolvo soluções web de ponta a ponta, unindo interfaces responsivas a back-ends escaláveis.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marceloliryo/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/marceloliryo/)
@@ -23,21 +23,14 @@ Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador v
 
 ### 🔬 Pesquisa e Robótica
 
-- **BahiaRT / ACSO (UNEB)** — pesquisador voluntário desde julho de 2025, trabalhando no robô de serviço **BILL**.
-- **Visão computacional:** pipeline de reconhecimento de objetos com **YOLOv8 + OpenCV + PyTesseract (OCR)** e estimativa de pose.
-- **Embarcados:** drivers ROS 2 e integração de sensores a laser, câmeras e microcontroladores **Arduino Nano**.
-- **Datasets:** métodos de avaliação e construção de datasets para treinar modelos YOLOv8 em robótica de serviço.
-
-### 📄 Produção científica
-
-- **LARA: Language-to-Action Robotic Architecture for Command Interpretation in Service Robotics** — coautor, aceito no **XVIII Simpósio Brasileiro de Robótica (SBR 2026)**.
-- **Pódio 3° lugar com o BILL da categoria @home da CBR 2026 que aconteceu em João Pessoa. De volta ao pódio pela primeira vez desde 2017 (9 anos depois)**
-- **Métodos de Criação de Datasets para Detecção de Objetos** — apresentado na **VI JAPEX/UNEB** (setembro de 2026), com Felipe Tinel e Lucas Oliveira Caldas.
-- Representei a BahiaRT e o ACSO/UNEB no **Mundo Senai 2026** e participei de eventos como **RoboCup** e **Robodori**.
+- **BahiaRT / ACSO (UNEB):** pesquisador voluntário desde julho de 2025 no robô de serviço **BILL**, atuando com visão computacional (reconhecimento de objetos com **YOLOv8 + OpenCV + PyTesseract/OCR**, estimativa de pose e construção/avaliação de datasets) e embarcados (drivers **ROS 2**, sensores a laser, câmeras e **Arduino**).
+- **Competição:** **3º lugar** com o BILL na categoria **@Home** da **CBR 2026** (João Pessoa), marcando a volta ao pódio pela primeira vez desde 2017 (9 anos depois).
+- **Produção científica:** coautor de *LARA: Language-to-Action Robotic Architecture for Command Interpretation in Service Robotics* (aceito no **XVIII SBR 2026**) e apresentador de *Métodos de Criação de Datasets para Detecção de Objetos* (**VI JAPEX/UNEB**, setembro de 2026).
+- **Eventos:** representante da BahiaRT e do ACSO/UNEB no **Mundo Senai 2026**, com participação também na **RoboCup 2025** e no **Robodori 2025**.
 
 ---
 
-<h3 align="center">🤖 Linguagens e Tecnologias</h3>
+<h3 align="center">─ Linguagens e Tecnologias ─</h3>
 
 <div align="center">
 
@@ -67,36 +60,33 @@ Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador v
 
 ---
 
-### 🚀 Projetos
+### 🛠️ Projetos
 
-- **BILL (BahiaRT@Home)** — visão computacional, OCR e estimativa de pose, além de componentes front-end da aplicação web da equipe.
-- **GlobalSIM** — aplicação web para consulta de cobertura internacional e gestão de clientes e eSIMs, com tabela hash, árvore B e grafos para organizar dados e calcular rotas.
-- **Restaurante Cleberlícia** — sistema de atendimento para restaurantes em Java e Swing, com gestão de mesas, cardápio, pedidos, cozinha e pagamentos, desenvolvido com princípios de orientação a objetos.
-<!-- - 🌐 **Farofa Vovó Dinah** — site institucional com mapa interativo de lojas (projeto de portfólio freelance). -->
-<!-- - 🎵 **Automação com Spotify + Last.fm** — scripts em Python (`spotipy`) para organizar playlists por artista e filtrar faixas por subgênero. -->
-<!-- - 🎮 **MinecraftServerSI** — servidor PaperMC para colegas da universidade (LuckPerms, BlueMap, DeluxeMenus, Skript). -->
-- **Godot 4** — protótipos de jogos.
+- **[GlobalSIM](https://github.com/MarceloLiryo/GlobalSIM-ED2)** — Aplicação em Flask que consulta a cobertura de eSIM por país e recomenda pacotes para roteiros internacionais. Usa tabela hash para consultar países, árvore B para indexar clientes e Dijkstra para calcular rotas de menor latência simulada em um grafo interativo.
+- **[Troca em Rede](https://github.com/MarceloLiryo/Troca-em-Rede---LP3)** — Plataforma de troca de produtos com Angular e Spring Boot. Os usuários publicam anúncios, pesquisam no catálogo por filtros e enviam propostas de troca com histórico.
+- **[PopcornHUB](https://github.com/FelipeTinel/PopcornHUB)** — Sistema em C++ que recomenda títulos de streaming a partir de um questionário de gênero e subgênero implementado com árvore binária de decisão. Ordena as sugestões por avaliação dentro do subgênero priorizado e mantém o histórico dos títulos mais assistidos em uma lista duplamente encadeada.
+- **[Restaurante Cleberlícia](https://github.com/blanskijanderson-coder/LP2---Restaurante-)** — Aplicação em Java Swing que simula o atendimento de um restaurante, da escolha da mesa ao pagamento com bônus de fidelidade. A cozinha tem uma tela própria para acompanhar e marcar pedidos como entregues.
 
 ### 🎓 Formação e Certificações
 
-- **Bacharelado em Sistemas de Informação** — UNEB (2025 – 2030)
-- **Linguaskill (Cambridge English) — B2**, com C1 em Leitura e Compreensão Auditiva
+- **Bacharelado em Sistemas de Informação** — UNEB (2025 – 2029)
+- **Linguaskill (Cambridge English) — NÍVEL B2**, com C1 em Leitura e Compreensão Auditiva
 - **Linguagem de Programação Python – Básico** — Fundação Bradesco
-- **Learn the Command Line** & outras certificações da **Codecademy** que ainda estão por vir.
+- **Learn the Command Line** & outras certificações da **Codecademy** em andamento
 
 ### 🎨 Outras habilidades
 
-- Suporte de TI (manutenção de PCs e notebooks, instalação de sistemas) e edição audiovisual (**Photoshop, Premiere Pro, Audacity**).
-- Tenho mais de 11 anos de Movimento Escoteiro (insígnias máximas de todos os ramos até o Ramo Pioneiro), o que moldou minha forma de liderar, comunicar e trabalhar em equipe.
+- Suporte de TI (manutenção de PCs e notebooks, instalação de sistemas), edição audiovisual (**Photoshop, Premiere**) e fotografia amadora.
+- Tenho mais de 11 anos de Movimento Escoteiro (com insígnias máximas de todos os ramos até o Ramo Pioneiro) no G.E. Antonio Vieira, onde transformei minha forma de liderar, trabalhar em equipe e ajudar a comunidade.
 
 ---
 
-### 📊 Estatísticas do Gitlab
+### 📊 Estatísticas
 
 <p align="center">
   <img src="./assets/gitlab-stats.svg" alt="Estatísticas do GitLab">
 </p>
-
-<!--![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MarceloLiryo&show_icons=true&theme=tokyonight&locale=pt-br)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MarceloLiryo&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8)
+<p align="center">
+  <img height="165" src="https://github-readme-stats-one-bice.vercel.app/api?username=MarceloLiryo&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ff4054&amp;icon_color=ff8699&amp;text_color=c9d1d9" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=MarceloLiryo&amp;layout=compact&amp;count_private=true&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ff4054&amp;text_color=c9d1d9" alt="Most used languages" />
+</p>
