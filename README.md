@@ -63,9 +63,9 @@ Sou graduando em Sistemas de Informação na UNEB (Salvador, BA) e pesquisador v
 ### 🛠️ Projetos
 
 - **[GlobalSIM](https://github.com/MarceloLiryo/GlobalSIM-ED2)** — Aplicação Flask que consulta cobertura eSIM com tabela hash, indexa clientes por ID em uma árvore B e calcula rotas de menor latência simulada com Dijkstra.
-- **[Troca em Rede](https://github.com/MarceloLiryo/Troca-em-Rede---LP3)** — Plataforma Angular com API Spring Boot para publicar anúncios, filtrar o catálogo e acompanhar propostas de troca.
+- **[Troca em Rede](https://github.com/MarceloLiryo/Troca-em-Rede---LP3)** — Plataforma Angular com API Spring Boot para postar anúncios, filtrar catálogo e acompanhar propostas de troca.
 - **[PopcornHUB](https://github.com/FelipeTinel/PopcornHUB)** — Recomendador de streaming em C++ com árvore binária de decisão para sugerir títulos e DLL para o histórico.
-- **[Restaurante Cleberlícia](https://github.com/blanskijanderson-coder/LP2---Restaurante-)** — Sistema em Java Swing com telas para clientes e cozinha, controle de mesas, status dos pedidos e pagamento.
+- **[Restaurante Cleberlícia](https://github.com/blanskijanderson-coder/LP2---Restaurante-)** — Sistema em Java Swing com telas para clientes e cozinha, controle de mesas, pedidos e pagamento.
 
 ### 🎓 Formação e Certificações
 
