@@ -18,6 +18,14 @@ jobs:
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
+          sed -i 's|.card { fill: #161b22; stroke: #30363d;|.card { fill: #0d1117; stroke: #0d1117;|' assets/gitlab-stats.svg
+          sed -i 's|.title { fill: #e6edf3;|.title { fill: #ff4054;|' assets/gitlab-stats.svg
+          sed -i 's|.sub { fill: #f1c40f;|.sub { fill: #c9d1d9;|' assets/gitlab-stats.svg
+          sed -i 's|.value { fill: #f0f6fc;|.value { fill: #c9d1d9;|' assets/gitlab-stats.svg
+          sed -i 's|.commit { fill: #58a6ff;|.commit { fill: #ff8699;|' assets/gitlab-stats.svg
+          sed -i 's|.push { fill: #a371f7;|.push { fill: #ff8699;|' assets/gitlab-stats.svg
+          sed -i 's|.mr { fill: #f778ba;|.mr { fill: #ff8699;|' assets/gitlab-stats.svg
+          sed -i 's|.project { fill: #3fb950;|.project { fill: #ff8699;|' assets/gitlab-stats.svg
           git add assets/gitlab-stats.svg
           git diff --staged --quiet || git commit -m "chore: update GitLab stats card"
           git push
